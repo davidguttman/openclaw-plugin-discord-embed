@@ -1,0 +1,7 @@
+{
+  "id": "openclaw-plugin-discord-embed",
+  "name": "Discord Embed",
+  "description": "Send rich embeds to Discord channels with full formatting support",
+  "version": "0.1.0",
+  "configSchema": {}
+}

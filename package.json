@@ -1,0 +1,21 @@
+{
+  "name": "openclaw-plugin-discord-embed",
+  "version": "0.1.0",
+  "description": "OpenClaw plugin for sending rich Discord embeds",
+  "type": "module",
+  "main": "index.ts",
+  "openclaw": {
+    "extensions": ["./index.ts"],
+    "configSchema": {},
+    "slots": ["tool"],
+    "catalog": {
+      "label": "Discord Embed",
+      "description": "Send rich embeds to Discord channels with full formatting support"
+    }
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  }
+}
